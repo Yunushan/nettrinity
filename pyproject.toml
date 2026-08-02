@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Continuous internet speed + quality test tool (CLI + GUI) with Rx/Tx loss/jitter metrics."
 readme = "README.md"
 requires-python = ">=3.11"
-license = { text = "MIT" }
+license = { text = "0BSD" }
 authors = [
   { name = "NetTrinity Contributors" }
 ]
